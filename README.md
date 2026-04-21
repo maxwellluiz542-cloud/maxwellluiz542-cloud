@@ -1,4 +1,4 @@
-<h1 align="center">Desenvolvedor em formação | focado em Java</h1>
+<h1 align="center">Desenvolvedor Java em formação</h1>
 
 ###
 
